@@ -1,0 +1,72 @@
+services:
+  vmetrics:
+    container_name: vmetrics
+    image: victoriametrics/victoria-metrics:latest
+    ports:
+      - 8429:8428
+    volumes:
+      - vmetricsdata:/victoria-metrics-data
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    command:
+      - "-storageDataPath=/victoria-metrics-data"
+      - "-retentionPeriod=1"
+      - "-promscrape.config=/etc/prometheus/prometheus.yml"
+    networks:
+      - vm_net
+
+  vlogs:
+    container_name: vlogs
+    image: victoriametrics/victoria-logs:latest
+    ports:
+      - 9429:9428
+    volumes:
+      - vlogsdata:/victoria-logs-data
+    command:
+      - "-storageDataPath=/victoria-logs-data"
+      - "-retentionPeriod=7d"
+    networks:
+      - vm_net
+
+  vtraces:
+    container_name: vtraces
+    image: victoriametrics/victoria-traces:latest
+    ports:
+      - 10429:10428
+      - 4317:4317
+    volumes:
+      - vtracesdata:/victoria-traces-data
+    command:
+      - "-storageDataPath=/victoria-traces-data"
+      - "-retentionPeriod=7d"
+      - "-otlpGRPCListenAddr=:4317"
+      - "-otlpGRPC.tls=false"
+    networks:
+      - vm_net
+
+  grafana:
+    container_name: grafana
+    image: grafana/grafana:11.2.0
+    depends_on:
+      - vmetrics
+      - vlogs
+      - vtraces
+    ports:
+      - 3001:3000
+    environment:
+      - GF_INSTALL_PLUGINS=victoriametrics-logs-datasource
+      - GF_AUTH_ANONYMOUS_ENABLED=true
+      - GF_AUTH_ANONYMOUS_ORG_ROLE=Admin
+    volumes:
+      - grafanadata:/var/lib/grafana
+      - ./grafana/provisioning/:/etc/grafana/provisioning/
+    networks:
+      - vm_net
+
+volumes:
+  vmetricsdata: {}
+  vlogsdata: {}
+  vtracesdata: {}
+  grafanadata: {}
+
+networks:
+  vm_net:
