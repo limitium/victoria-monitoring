@@ -53,12 +53,12 @@ services:
     ports:
       - 3001:3000
     environment:
-      - GF_INSTALL_PLUGINS=victoriametrics-logs-datasource
       - GF_AUTH_ANONYMOUS_ENABLED=true
       - GF_AUTH_ANONYMOUS_ORG_ROLE=Admin
     volumes:
       - grafanadata:/var/lib/grafana
       - ./grafana/provisioning/:/etc/grafana/provisioning/
+      - ./grafana/plugins:/var/lib/grafana/plugins
     networks:
       - vm_net
 

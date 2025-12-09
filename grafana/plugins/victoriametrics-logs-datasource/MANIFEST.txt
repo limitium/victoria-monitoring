@@ -1,0 +1,54 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+{
+  "manifestVersion": "2.0.0",
+  "signatureType": "commercial",
+  "signedByOrg": "victoriametrics",
+  "signedByOrgName": "VictoriaMetrics",
+  "plugin": "victoriametrics-logs-datasource",
+  "version": "0.22.4",
+  "time": 1764929004106,
+  "keyId": "7e4d0c6a708866e7",
+  "files": {
+    "CHANGELOG.md": "c682e0b4746fe1de065d55963c34751f2b81f781b058eed97b16bacc952a1de6",
+    "victoriametrics_logs_backend_plugin_darwin_arm64": "d1dde4ee12d92d80553cf441b0765a043826eaf945a0a13eaa319166a6c44df4",
+    "victoriametrics_logs_backend_plugin_windows_amd64.exe": "5527151ef3d25eb33b2729f52cdd766c3256a209f2fe8947644a826d48e6dd71",
+    "LICENSE": "4c3d102580bb7fc8f1beaee70a439aaacd14fa0a04598df8c246ba09906808e0",
+    "module.js": "a4c574698723a387d9becb5a5b65fe865a1d0e477696000ba6e26b48d36b759a",
+    "victoriametrics_logs_backend_plugin_linux_arm": "1570bfde742e33c20bd725d30e4d5af71779cee64c00249763318e224f076a48",
+    "img/panel_table_transformation.png": "9862def4b261c987f34bf696fa3a1e4d803f36477eb268a8a9256c6fbdec84f0",
+    "img/explore.png": "7f882322027212e3fe51ea950a3f727ebfaa16f52818c6921819948f96c473f3",
+    "img/alerting.png": "a157cc2f772d27a12d91315ffadac9a654aa85ab593aac5108f64e4cfb7cab85",
+    "img/derived_fields_explore.png": "9c7af2086b0aaff09ba45626952388b64441edf16e8f9f351b2d63b2e5c44a2c",
+    "img/derived_fields_cfg.png": "d1f5abca44ddbda4d25e43120ef05ac4c4de1af5c0020b7d8a59d03438c888a1",
+    "img/logo.svg": "7f23f0c7190969944b31ed09a5f70534f025e3d6dbf4d99fb061b73bf287a4c3",
+    "img/datasource.png": "d3f39adc531bf4e008fc687b247a464550ab1f4e2b1f8a9c9e92f72963ea153c",
+    "img/dashboard.png": "ac385d46196c8fa66acfe6fba229eaa15b5783ae5eecf03018376c54f6b037e2",
+    "img/panel_table.png": "59b1be7c1eb852bfe721cdbc91d7430104cd13aab8027b4b9b86ff2939901d94",
+    "img/panel_time_series.png": "84c6d65676732577213af0e6d747e3ff62f9ae132b3a3388d3143bacc9527643",
+    "img/panel_stat.png": "92bf58a0864fbc9016fc38849bc0ced0b439ad7a50c81b1c442404755c7c9932",
+    "img/panel_logs.png": "ca28b9bf150a221e8cfdee8c7197b7d8f1cf878e540279bcceb5bc5604d621d5",
+    "img/trace_to_logs.png": "98380f1c8dc06f38232c1259f73af31217f559693c825867d4611dae16702d90",
+    "img/multitenancy_configuration.png": "249974b98052ee90816a62d367e07602fb405c6c6adc96c586daefd3c155956b",
+    "victoriametrics_logs_backend_plugin_linux_arm64": "548b1fc4b80cde58974acc8127c52840566f3577dd8db978d2ff8e48cf1be995",
+    "go_plugin_build_manifest": "997aa32c22f385bfef0b70af1fce419b0ec0ff4818690e80c9bc02a9a928c1ba",
+    "victoriametrics_logs_backend_plugin_linux_s390x": "f10e606447cb7dd4248e6aa84d95e89f3a90bd6ea36bf08eb0a99d455fa8d902",
+    "README.md": "82f9bc5e5edc754c543727c46242c42c2b6955b9470d225c3f6ebc0978a7c0b6",
+    "module.js.map": "251818e3b915b8dbed9ee966deca2e4374282d86bcad1df0e53a358870c8c026",
+    "plugin.json": "fee7c4dee8a5d7bade8600aee31f1319af1217b5f1fe89d7aec9713c3e61ecc4",
+    "victoriametrics_logs_backend_plugin_linux_amd64": "158bff760297541415805c10e2b43b8f1fda4ce09c589887d311d4105c2c026d",
+    "victoriametrics_logs_backend_plugin_freebsd_amd64": "319c3ef8c33fd7ee39e2a3d5eb393c0502b11c96a0159a137dfe0953051ab56c",
+    "victoriametrics_logs_backend_plugin_darwin_amd64": "0b4d7c4c6e20f51f35278f8bbe5f9b2858d5b6dd212c3a12c813c845e95a1e1f"
+  }
+}
+-----BEGIN PGP SIGNATURE-----
+
+wsA9BAETCgBtBYJpMq3sCRB+TQxqcIhm50UUAAAAAAAcACBzYWx0QG5vdGF0
+aW9ucy5vcGVucGdwanMub3JnnzUtuOTRslVd1RLKrkjmlwRYXXxyC29eyJlm
+u6NKblwWIQTzOyW2kQdOhGNlcPN+TQxqcIhm5wAApU8CBiCEQehf112dpQbZ
+ntcsKkKK2WcBi/f8F7QgNP7IdINCOE2ID+6EPN3xHBjdA9Vv5ntuHPGTiIbv
+Fr1oLP5+JsVEAgdknDXFOz3RmMhtr78wmeABN+ceBJqA+gIQwiQXpzMxT27L
+PEdznel49g3WSxZw/NmojG6clTEa/DeIuqSGNuEvRg==
+=2CnN
+-----END PGP SIGNATURE-----
